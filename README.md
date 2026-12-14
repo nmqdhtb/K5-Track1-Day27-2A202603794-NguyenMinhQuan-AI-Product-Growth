@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Thời gian tới giá trị đầu tiên (Time-to-first-value), giả định tháng đầu hiện 34 ngày (trung vị 3 SME đầu), màu ĐỎ.
+- Luật chạy đầu tiên: Luật 1 ⏹, vì số giả định tháng đầu L1 = 34 ngày đã vượt ngưỡng đỏ > 30 ngày trên 3 SME triển khai gần nhất dù khách đã gửi đủ khung năng lực từ tuần 1.
+- Tôi sẽ KHÔNG: Không tuyển thêm nhân sự bán hàng hay chạy thêm quảng cáo B2B để kéo thêm hợp đồng vào phễu triển khai đang tắc dù phễu cơ hội L3 đang XANH (3,5 lần).
